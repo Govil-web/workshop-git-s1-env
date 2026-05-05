@@ -2,7 +2,7 @@
 // Workshop Git S2 — Sesión: Ramas que no duelen
 
 const CONFIG = {
-  timeout: 3000,        // línea clave para el conflicto
+  timeout: 3000,        // login: sesión corta
   maxRetries: 3,
   endpoint: '/api/auth'
 };
